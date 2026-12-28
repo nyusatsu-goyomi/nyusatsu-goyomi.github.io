@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nyusatsu-goyomi.github.io/sitemap.xml
